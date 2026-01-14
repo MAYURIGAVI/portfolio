@@ -1,0 +1,98 @@
+body{
+font-family:Segoe UI,sans-serif;
+background:#ffffff;
+padding-top:80px
+}
+
+.navbar{
+background:#ffffff;
+box-shadow:0 10px 30px rgba(0,0,0,.05)
+}
+
+.navbar-brand{
+font-weight:700;
+font-size:24px;
+background:linear-gradient(90deg,#e91e63,#3f51b5);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent
+}
+
+.nav-link{
+color:#444;
+font-weight:500;
+margin-left:20px
+}
+
+.nav-link:hover,
+.nav-link.active{
+color:#e91e63
+}
+
+.hero-badge{
+display:inline-block;
+background:linear-gradient(90deg,#e91e63,#3f51b5);
+color:#fff;
+padding:6px 18px;
+border-radius:20px;
+font-size:14px;
+margin-bottom:20px
+}
+
+.hero-title{
+font-size:3.5rem;
+font-weight:800;
+line-height:1.2
+}
+
+.hero-title span{
+color:#3f51b5
+}
+
+.btn-main{
+background:linear-gradient(135deg,#e91e63,#3f51b5);
+color:#fff;
+border:none;
+padding:14px 30px;
+border-radius:14px;
+font-size:16px
+}
+
+.btn-outline{
+border:2px solid #3f51b5;
+color:#3f51b5;
+padding:14px 30px;
+border-radius:14px
+}
+
+.section{
+padding:90px 0
+}
+
+.section-title{
+font-size:2.5rem;
+font-weight:700;
+background:linear-gradient(90deg,#e91e63,#3f51b5);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+margin-bottom:30px
+}
+
+.card-box{
+border:none;
+border-radius:22px;
+box-shadow:0 20px 40px rgba(63,81,181,.15);
+padding:30px;
+background:#fff
+}
+
+footer{
+padding:30px 0;
+border-top:1px solid #eee;
+text-align:center
+}
+
+.social a{
+font-size:22px;
+margin:0 10px;
+color:#e91e63
+}
